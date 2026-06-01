@@ -63,4 +63,3 @@ while scelta != 0:
 
     else:
         print("Scelta non valida\n")
-        print
